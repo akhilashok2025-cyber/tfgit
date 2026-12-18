@@ -3,7 +3,7 @@ resource "azurerm_network_security_group" "webnsg" {
   resource_group_name = "TCS-TF-Labs"
   location = "centralindia"
   tags = {
-    purpose = "demo nsg"
+    purpose = "demo nsg01s"
   }
 }
 resource "azurerm_network_security_rule" "webrule40" {
