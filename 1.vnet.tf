@@ -1,3 +1,6 @@
+provider "azurerm" {
+    features{}
+}
 #create a vnet in TCS-TF-Labs with address block
 resource "azurerm_virtual_network" "vnet" {
   name = "vnet30"
